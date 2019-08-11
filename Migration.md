@@ -45,3 +45,6 @@ end tell
 
 It essentially simulates typing, which was unfortunately necessary for me at one point x\_x.
 
+## Migrating Media/Uploads
+
+All files uploaded to a WordPress site are saved to `wp-content/uploads`. To migrate these to the new server, simply copy the old uploads folder and transfer the contents to the new uploads folder. I say simple, but this may take hours because the uploads fold may be tens of gigabytes in size.
