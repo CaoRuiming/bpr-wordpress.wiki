@@ -1,0 +1,1 @@
+Welcome to the Brown Poliltical Review website wiki! This is primarily meant for developers and maintainers of the website.
