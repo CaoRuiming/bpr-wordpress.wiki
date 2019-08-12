@@ -1,6 +1,6 @@
 # Website Setup
 
-This page will cover loose ends after setting up a new server and migrating content.
+This page will cover loose ends after [[setting up a new server|Deployment]] and [[migrating content|Migration]].
 
 You may notice that the website says that its theme is missing when you navigate to the front page. Just login to WordPress and change the theme to `bpr2018` (it may have a large `Tonik` logo).
 
