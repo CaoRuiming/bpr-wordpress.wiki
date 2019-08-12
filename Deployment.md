@@ -21,7 +21,7 @@ The current staging site is hosted by [DigitalOcean](https://www.digitalocean.co
 11. Within `/var/www/`, copy `wp-config.php` from `html` to the repo (`bpr-wordpress`).
 12. Rename `html` to something else, and rename `bpr-wordpress` to `html`.
 13. Go to IP address in browser (http://\<IP address\>) and set up WordPress.
-14. Data migration will be covered in a separate page.
+14. [[Data migration is covered in a separate page|Migration]].
 
 ### Installing Composer
 
