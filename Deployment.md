@@ -2,6 +2,8 @@
 
 This document will contain instructions and general notes on deploying this website (applicable to both staging and production).
 
+If you wish to deploy updates to existing servers, look at the section at the bottom of the page.
+
 ## Current Setup
 
 The current staging site is hosted by [DigitalOcean](https://www.digitalocean.com/). DNS is managed by [Bluehost](https://www.bluehost.com/), and the domain name is registered through [GoDaddy](https://www.godaddy.com/).
@@ -39,3 +41,15 @@ sudo chown -R www-data:www-data /var/www/bpr-wordpress
 sudo find /var/www/wordpress/ -type d -exec chmod 750 {} \;
 sudo find /var/www/wordpress/ -type f -exec chmod 640 {} \;
 ```
+
+## Deploying Updates
+
+If you want to push updates to an existing instance of this website, you're looking in the right place! Follow these steps:
+
+1. Make sure your updates are committed and push to Github.
+2. SSH into the server (`ssh root@\<IP address or url\>`).
+3. Navigate to the root directory of the WordPress installation (`/var/www/html`) and stash all uncommitted changes using `git stash` (run `git add -A` before stashing if there are untracked changes).
+4. `git pull`
+5. `git stash pop`
+6. Navigate to the theme directory (`/var/www/html/wp-content/themes/bpr2018`) and run `npm run prod` to build the front end assets.
+7. Logout.
