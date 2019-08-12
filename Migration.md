@@ -1,6 +1,6 @@
 # Migration
 
-This page will cover how to migrate data from the production site to a staging site. This is not the best guide, but it has worked at least once. We will assume that you have already followed the directions from the Deployments page of this wiki.
+This page will cover how to migrate data from the production site to a staging site. This is not the best guide, but it has worked at least once. We will assume that you have already followed the directions from the [[Deployment page|Deployment]] of this wiki.
 
 ## Migrating the Database
 
