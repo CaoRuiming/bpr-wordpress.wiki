@@ -1,5 +1,3 @@
-# HTTPS
-
 This page will cover how to add ssl/https to a running server. This will assume you have set up a server using the steps outlined in the [[Deployment page|Deployment]] of this wiki.
 
 We will be using Let's Encrypt to get an ssl certificate for free! Fortunately for us, certbot is already installed to our [Wordpress DigitalOcean Droplet](https://marketplace.digitalocean.com/apps/wordpress).
