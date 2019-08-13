@@ -18,3 +18,19 @@ Navigate to `http://localhost:8080` in a browser of your choice and create a new
 Navigate to the actual WordPress installation in your browser and walk through the WordPress setup process. It doesn't really matter how you fill the fields (be aware that the email that you submit may get emails from this local installation); however, note that the default login credentials for the blank database that you created are `root` for both the username and password (at least on MAMP).
 
 If you want to have your local installation have the same content as the production (main deployed website), look at the [[migration guide|Migration]]. Be aware that you may not have full access the MySQL server set up by MAMP/WAMP, so make full use of the database search and replace functionality of the migration WordPress plugin (detailed in the [[migration guide|Migration]]).
+
+## Startup
+
+The primary theme of this installation is based on [Tonik](https://labs.tonik.pl/theme/), so installation of dependencies is required. Composer and NPM will need to be installed beforehand.
+
+```
+cd wp-content/themes/bpr2018
+composer install
+npm install
+npm run dev
+```
+
+To have assets automatically compile on save, run:
+```
+npm run dev && npm run watch
+```
