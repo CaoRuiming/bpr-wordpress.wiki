@@ -1,6 +1,7 @@
 Welcome to the Brown Political Review website wiki! This is primarily meant for developers and maintainers of the website.
 
 - Developer Guides
+  - [[Dev Setup]]
   - [[Deployment]]
   - [[Migration]]
   - [[Website Setup]]
