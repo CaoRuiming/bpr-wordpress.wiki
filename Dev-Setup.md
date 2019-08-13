@@ -2,7 +2,7 @@ This page will cover the basics on setting up this website to run locally for de
 
 ## Software to Install
 
-macOS: Install [MAMP](https://www.mamp.info/en/)
+macOS: Install [MAMP](https://www.mamp.info/en/) \
 Windows: Install [WAMP](http://www.wampserver.com/en/)
 
 These tools will install and set up and environment with Apache, MySQL, and PHP for you.
