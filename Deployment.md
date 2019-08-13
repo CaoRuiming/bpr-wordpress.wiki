@@ -1,5 +1,3 @@
-# Deployment
-
 This document will contain instructions and general notes on deploying this website (applicable to both staging and production).
 
 If you wish to deploy updates to existing servers, look at the section at the bottom of the page.
