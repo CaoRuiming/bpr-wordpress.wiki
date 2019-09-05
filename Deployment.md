@@ -34,10 +34,18 @@ sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 
 ### Setting Up Server File Permissions
 
+If you haven't renamed the repo root folder to `html`:
 ```bash
 sudo chown -R www-data:www-data /var/www/bpr-wordpress
-sudo find /var/www/wordpress/ -type d -exec chmod 750 {} \;
-sudo find /var/www/wordpress/ -type f -exec chmod 640 {} \;
+sudo find /var/www/bpr-wordpress/ -type d -exec chmod 750 {} \;
+sudo find /var/www/bpr-wordpress/ -type f -exec chmod 640 {} \;
+```
+
+Else:
+```bash
+sudo chown -R www-data:www-data /var/www/html
+sudo find /var/www/html/ -type d -exec chmod 750 {} \;
+sudo find /var/www/html/ -type f -exec chmod 640 {} \;
 ```
 
 ## Deploying Updates
