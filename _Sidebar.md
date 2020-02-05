@@ -2,6 +2,7 @@
   - [[Changing Category Names]]
   - [[Editing Navigation Menus]]
   - [[Scheduling Post Publish Times]]
+  - [[Embedding D3 Graphics in Posts]]
 - Development
   - [[Technical Details]]
   - [[Dev Setup]]
