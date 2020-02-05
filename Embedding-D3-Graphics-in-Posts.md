@@ -1,10 +1,10 @@
 ### D3 Graphics
 The Javascript library [D3.js](https://d3js.org/), also referred to as Data-Driven Documents, is a great tool for producing dynamic, interactive data visualizations in web browsers. This page is a quick guide to embedding custom D3 graphics in WordPress. 
 
-To embed D3 graphics in a WordPress post, select `Add Block > Formatting > Custom HTML`. Within the HMTL block, add:
+To embed D3 graphics in a WordPress post, select `Add Block > Formatting > Custom HTML`. Within the HMTL block, add something like:
 
-```
-<div id="name"></div>
+```html
+<div id="some-id"></div>
 
 <script> 
   /* insert D3 code */
@@ -13,7 +13,7 @@ To embed D3 graphics in a WordPress post, select `Add Block > Formatting > Custo
 The current version of D3 used by BPR is v5.12.0. If errors occur, be sure to check up-to-date documentation to ensure that method names are correct for this version. 
 
 ### Example of donut chart
-```
+```html
 <div id="donut"></div>
 
 <script>
