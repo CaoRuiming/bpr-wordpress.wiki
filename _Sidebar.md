@@ -1,4 +1,5 @@
 - Content Management
+  - [[Changing the Popular Articles Carousel]]
   - [[Changing Category Names]]
   - [[Editing Navigation Menus]]
   - [[Scheduling Post Publish Times]]
