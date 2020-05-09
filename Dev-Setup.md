@@ -27,6 +27,12 @@ Navigate to `http://localhost:8080` in a browser of your choice and walk through
 
 If you want your local installation to have the same content as the production (main deployed website), look at the [[migration guide|Migration]]. Be aware getting full access the MySQL server in the docker container may be tricky, so make use of the database search and replace functionality of the migration WordPress plugin (detailed in the [[migration guide|Migration]]).
 
+If you want to 'enter' any of the website Docker containers (there's one for WordPress and one for MySQL), you can use the following command. You can get the container names from `docker ps`.
+
+```bash
+docker exec -it <container_name> bash
+```
+
 ## Startup
 
 The primary theme of this installation is based on [Tonik](https://labs.tonik.pl/theme/), so installation of dependencies is required. Composer and NPM will need to be installed beforehand.
