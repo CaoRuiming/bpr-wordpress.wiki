@@ -42,3 +42,7 @@ To have assets automatically compile on save, run:
 ```
 npm run dev && npm run watch
 ```
+
+## Docker Plugin Issues
+
+If you are asked for FTP login credentials when dealing with plugins, this link may be helpful: https://gist.github.com/dianjuar/1b2c43d38d76e68cf21971fc86eaac8e
