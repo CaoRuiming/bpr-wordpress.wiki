@@ -19,3 +19,7 @@ RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R,L]
 ```
+
+# Past Config Issue (for future reference)
+
+We had an issue in the past where redirection from http to https would change `http://brownpoliticalreview.org` to `https://<IP address of server>`. This issue was due to incorrect configurations in Apache. To fix this issue, navigate to `/etc/apache2/sites-enabled` and, for each of the files in this directory, replace all instances of the IP address with the correct website URL (e.g. "brownpoliticalreview.org").
