@@ -13,3 +13,4 @@
   - [[Setting up HTTPS|HTTPS]]
 - Maintenence
   - [[Updating SSL Certificates]]
+  - [[Updating WordPress and Plugins]]
