@@ -13,5 +13,6 @@ Welcome to the Brown Political Review website wiki! This is primarily meant for 
   - [[Migration]]
   - [[Website Setup]]
   - [[Setting up HTTPS|HTTPS]]
-- Maintenence
+- Maintenance
   - [[Updating SSL Certificates]]
+  - [[Updating WordPress and Plugins]]
