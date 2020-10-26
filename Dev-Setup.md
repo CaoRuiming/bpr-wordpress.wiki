@@ -51,4 +51,8 @@ npm run dev && npm run watch
 
 ## Docker Plugin Issues
 
-If you are asked for FTP login credentials when dealing with plugins, this link may be helpful: https://gist.github.com/dianjuar/1b2c43d38d76e68cf21971fc86eaac8e
+If you are asked for FTP login credentials when dealing with plugins, put this in your `wp-config.php`
+
+```php
+define('FS_METHOD', 'direct');
+```
