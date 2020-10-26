@@ -16,3 +16,4 @@ Welcome to the Brown Political Review website wiki! This is primarily meant for 
 - Maintenance
   - [[Updating SSL Certificates]]
   - [[Updating WordPress and Plugins]]
+  - [[Running Staging]]
