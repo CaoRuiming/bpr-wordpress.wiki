@@ -6,7 +6,7 @@
 3. Under "Choose an image", select "Snapshots", and choose the most recent staging snapshot
 4. Under "Choose a plan", select the least expensive plan that can support the selected image
 5. Under "Choose a datacenter region", select New York
-6. For authentication, it is recommended to use the password option, since SSH sometimes causes issues.
+6. For authentication, it is recommended to use the password option, since SSH key authentication sometimes causes issues.
 7. Click "Create Droplet"
 
 ## Assigning a floating IP
