@@ -15,3 +15,4 @@
   - [[Updating SSL Certificates]]
   - [[Updating WordPress and Plugins]]
   - [[Running Staging]]
+  - [[Backing Up]]
