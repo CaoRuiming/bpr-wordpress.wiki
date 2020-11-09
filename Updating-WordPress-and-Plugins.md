@@ -4,7 +4,7 @@ At least once a month, we should update the website's version of WordPress and p
 
 1. Launch the website locally using Docker or your preferred WordPress environment
 2. Log in to the admin console locally and [update WordPress](https://wordpress.org/support/article/updating-wordpress/#one-click-update)
-3. Next, update the plugins on the plugin updates page
+3. Next, update the plugins on the plugin updates page, checking for breaking changes
 4. Commit and push the local repository to master
 5. `ssh` into `root@brownpoliticalreview.org`
 6. (Optional) run `sudo apt update`, `sudo apt upgrade` (type yes when prompted)
