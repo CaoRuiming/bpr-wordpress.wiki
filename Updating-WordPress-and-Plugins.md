@@ -11,5 +11,6 @@ At least once a month, we should update the website's version of WordPress and p
 7. Navigate to `/var/www/html`
 8. Run `git add -A`, `git stash`, `git pull`, `git stash apply`
 9. Open the website in a browser to make sure that nothing is broken
-10. Log out of the `ssh` session
-11. (Optional, but recommended) create a new snapshot (backup) of the server through the [DigitalOcean](https://www.digitalocean.com) website
+10. (Optional) Run `sudo reboot [now]` when there is low website traffic
+11. Log out of the `ssh` session
+12. (Optional, but recommended) create a new snapshot (backup) of the server through the [DigitalOcean](https://www.digitalocean.com) website
