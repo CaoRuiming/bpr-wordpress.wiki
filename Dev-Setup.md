@@ -56,3 +56,9 @@ If you are asked for FTP login credentials when dealing with plugins, put this i
 ```php
 define('FS_METHOD', 'direct');
 ```
+
+## Common Issues
+
+If you find that all of your posts are not being linked correctly (i.e. you can see the posts in the Posts tab of the dashboard, but the links don't work), opening Settings > Permalinks fixes it.
+
+If images are not being linked, run `sudo chmod 755 bpr-wordpress/ -R`.
