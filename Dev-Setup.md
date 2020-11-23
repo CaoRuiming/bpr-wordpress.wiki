@@ -62,3 +62,18 @@ define('FS_METHOD', 'direct');
 If you find that all of your posts are not being linked correctly (i.e. you can see the posts in the Posts tab of the dashboard, but the links don't work), opening Settings > Permalinks fixes it.
 
 If images are not being linked, run `sudo chmod -R 755 bpr-wordpress/`.
+
+If certain urls can't be found, change the contents of the `htaccess` file to be the following:
+```
+# BEGIN WordPress
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>
+
+# END WordPress 
+```
