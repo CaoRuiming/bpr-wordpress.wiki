@@ -63,7 +63,7 @@ If you find that all of your posts are not being linked correctly (i.e. you can 
 
 If images are not being linked, run `sudo chmod -R 755 bpr-wordpress/`.
 
-If certain urls can't be found, change the contents of the `htaccess` file to be the following:
+If certain urls can't be found, change the contents of the `.htaccess` file to be the following:
 ```
 # BEGIN WordPress
 <IfModule mod_rewrite.c>
