@@ -9,6 +9,10 @@ To restore a local sqldump, make sure that there is a `backup.sql` in the root p
 The process for making and restoring sqldumps for production and staging servers, adapt the shell commands in `Makefile`. Production and staging do not run the website in Docker containers. You can find database login credentials in `wp-config.php`
 
 
+Here is the command for making a sqldump on production:
+```mysqldump -uwordpress -p<password_from_wp-config.php> --databases wordpress --skip-comments > backup.sql```
+
+
 ## Creating a DigitalOcean Droplet Backup
 1. Navigate to the `bpr-wordpress-production-1` droplet
 2. Navigate to snapshots
