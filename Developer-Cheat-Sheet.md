@@ -50,4 +50,19 @@ To set things up so that new changes in the `.scss` files are automatically comp
 npm run dev && npm run watch
 ```
 
+This makes a script run continuously until you stop it manually. You can terminate the script by use the `ctrl - c` keyboard shortcut, or you can use the 'nuclear option' and close the terminal tab/window that the script is running in.
+
+## Changing the HTML of the Website
+
+When you need to make edits or additions to the HTML structure of the website, you'll probably need to edit files with the extension `.tpl.php`. These `.tpl.php` files are located in `<repository_root_directory>/wp-content/themes/bpr2018/resources/templates`.
+
+Note that these are [PHP](https://www.php.net/docs.php) files and often call upon [WordPress APIs/functions](https://codex.wordpress.org). When you come across a PHP function that you are not familiar with, you can often find helpful posts on the internet by googling "wordpress <name_of_function>". This amazing community support is the beauty of using WordPress as the CMS (content management system) of the BPR website!
+
+Note that you will not need to compile changes made to PHP files for your changes to take effect. You just might need to refresh your browser window.
+
+## Adding Script or Style Imports to the Head of the Website
+
+If you want to import some kind of script like jQuery or D3.js into the website, you can do so in `<repository_root_directory>/wp-content/themes/bpr2018/functions.php`. There is function called `register_scripts` where scripts are imported.
+
+In general, if you want to add a new script to `functions.php`, you should download the 'minified' script (usually with the file extension `.min.js`) and save it into the repository with the other scripts. This ensures that the website will self-host these dependencies, which may help maintainability and speed of the website in the long term.
 
