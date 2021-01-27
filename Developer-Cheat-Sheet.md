@@ -60,6 +60,18 @@ Note that these are [PHP](https://www.php.net/docs.php) files and often call upo
 
 Note that you will not need to compile changes made to PHP files for your changes to take effect. You just might need to refresh your browser window.
 
+### Debugging PHP
+
+To print out the value of a PHP variable onto the webpage, you can call the `var_dump` function like so:
+```php
+var_dump($some_variable_name)
+```
+
+To have WordPress show error messages on webpages (they are silenced by default), add the following line to the bottom of `<repository_root_directory>/wp-config.php`. You may have create a new file called `wp-config.php` if it does not already exist.
+```php
+define( 'WP_DEBUG', true );
+```
+
 ## Adding Script or Style Imports to the Head of the Website
 
 If you want to import some kind of script like jQuery or D3.js into the website, you can do so in `<repository_root_directory>/wp-content/themes/bpr2018/functions.php`. There is function called `register_scripts` where scripts are imported.
