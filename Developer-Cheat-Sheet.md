@@ -1,6 +1,6 @@
 This wiki page includes instructions on how to do the most commonly done things during web development.
 
-For context, some of these section may request you to run commands from one of these two directories:
+For context, some of these sections may request you to run commands from one of these two directories:
 - **repository root directory**: this is the "top level" directory of the website; includes the file `docker-compose.yml`
 - **theme root directory**: this is the directory named `bpr2018` that contains of the files for the website's custom theme; this is located in `<repository_root_directory>/wp-content/themes` directory
 
@@ -47,7 +47,7 @@ You can then reload your the local website in your browser to see the changes.
 
 To set things up so that new changes in the `.scss` files are automatically compiled as you save them run this command in the theme root directory:
 ```bash
-npm run dev && npm run watch
+npm run watch
 ```
 
 This makes a script run continuously until you stop it manually. You can terminate the script by use the `ctrl - c` keyboard shortcut, or you can use the 'nuclear option' and close the terminal tab/window that the script is running in.
