@@ -7,6 +7,7 @@ Welcome to the Brown Political Review website wiki! This is primarily meant for 
   - [[Scheduling Post Publish Times]]
   - [[Embedding D3 Graphics in Posts]]
 - Development
+  - [[Developer Cheat Sheet]]
   - [[Technical Details]]
   - [[Dev Setup]]
   - [[Deployment]]
