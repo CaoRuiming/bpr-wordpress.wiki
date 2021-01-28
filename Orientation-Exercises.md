@@ -8,9 +8,9 @@ Edit the styling of the website so that the body text colors of the front page o
 
 ## Task 2
 
-Duplicate the carousel at the top of the homepage so that there are two carousels, one on top of the other. The end result should look like [this screenshot](https://drive.google.com/file/d/1KpmaEPRsTH0JY_cZ7_me6OJ3FmQPw9a-/view?usp=sharing)
+Duplicate the carousel at the top of the homepage so that there are two carousels, one on top of the other. The end result should look like [this screenshot](https://drive.google.com/file/d/1KpmaEPRsTH0JY_cZ7_me6OJ3FmQPw9a-/view?usp=sharing).
 
-This task maybe tricky, so here are some tips:
+This task may be tricky without prior knowledge of PHP and JavaScript, so here are some tips:
 - The second carousel should not have the line `$categories = get_field('featured_post_categories_carousel');`
 - You may need to comment out/remove one of the script tags like the one below:
 ```php
