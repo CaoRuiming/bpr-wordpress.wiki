@@ -32,9 +32,19 @@ If you check out the current format of the post dates on the home page, you'll s
 
 Hints:
 - looks at the files with the file extension `.tpl.php` in the directory `<repository_root_directory>/wp-content/themes/bpr2018/resources/templates/partials/post`
+- for the carousel, you may need to look in `front-page.tpl.php`
 - the following documentation links may be helpful
     - https://developer.wordpress.org/reference/functions/get_the_date/
     - https://www.php.net/manual/en/datetime.format.php
 
+## Task 4
 
+Add a new script in a new `.js` file to the website! This script should show an alert to users using the following JavaScript:
+```js
+alert('the script is working!);
+```
+
+If you want, you can make the script to fancier things as well.
+
+To import the new script, you'll to update `<repository_root_directory>/wp-content/themes/bpr2018/functions.php`. Look at how `alert.js` is integrated into the website as an example of how to do the same for your script.
  
