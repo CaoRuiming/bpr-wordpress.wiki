@@ -25,7 +25,7 @@ Run the following command in the repository root directory:
 make down
 ```
 
-If ou are running things on a Windows computer, run the following command instead:
+If you are running things on a Windows computer, run the following command instead:
 ```bash
 docker-compose down
 ```
