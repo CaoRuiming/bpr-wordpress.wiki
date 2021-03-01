@@ -83,3 +83,21 @@ If you want to import some kind of script like jQuery or D3.js into the website,
 
 In general, if you want to add a new script to `functions.php`, you should download the 'minified' script (usually with the file extension `.min.js`) and save it into the repository with the other scripts. This ensures that the website will self-host these dependencies, which may help maintainability and speed of the website in the long term.
 
+## Using `git` to Commit and Push Changes
+
+```bash
+git add -A                         # tells git that you want to include the changes to all files in the next commit
+git status                         # checking commit status
+git stash                          # puts away the new changes onto a stash
+git pull                           # takes changes from git to my versions of the files
+git checkout -b "new_branch_name"  # makes a new branch with the name after -b
+git branch                         # shows all branches; press the 'q' key to exit
+git stash apply                    # takes the most recent thing stashed and apply it
+git add -A
+git status
+git commit -m "descriptive commit comment"
+git push origin "new_branch_name"
+git checkout master                # return to master branch
+git branch -D "new_branch_name"
+```
+
