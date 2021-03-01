@@ -85,6 +85,8 @@ In general, if you want to add a new script to `functions.php`, you should downl
 
 ## Using `git` to Commit and Push Changes
 
+Here's a sample workflow:
+
 ```bash
 git add -A                         # tells git that you want to include the changes to all files in the next commit
 git status                         # checking commit status
