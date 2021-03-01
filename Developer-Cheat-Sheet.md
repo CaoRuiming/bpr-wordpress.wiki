@@ -50,6 +50,11 @@ To set things up so that new changes in the `.scss` files are automatically comp
 npm run watch
 ```
 
+Or you could equivalently run this command in the project root directory:
+```bash
+make dev
+```
+
 This makes a script run continuously until you stop it manually. You can terminate the script by use the `ctrl - c` keyboard shortcut, or you can use the 'nuclear option' and close the terminal tab/window that the script is running in.
 
 ## Changing the HTML of the Website
