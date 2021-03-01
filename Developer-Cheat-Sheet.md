@@ -50,7 +50,7 @@ To set things up so that new changes in the `.scss` files are automatically comp
 npm run watch
 ```
 
-Or you could equivalently run this command in the project root directory:
+Or you could equivalently run this command in the repository root directory:
 ```bash
 make dev
 ```
