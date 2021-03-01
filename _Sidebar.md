@@ -12,6 +12,7 @@
   - [[Migration]]
   - [[Website Setup]]
   - [[Setting up HTTPS|HTTPS]]
+  - [[Orientation Exercises]]
 - Maintenence
   - [[Updating SSL Certificates]]
   - [[Updating WordPress and Plugins]]
