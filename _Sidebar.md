@@ -4,6 +4,7 @@
   - [[Editing Navigation Menus]]
   - [[Scheduling Post Publish Times]]
   - [[Embedding D3 Graphics in Posts]]
+  - [[Editing Alert Header Content]]
 - Development
   - [[Developer Cheat Sheet]]
   - [[Technical Details]]
