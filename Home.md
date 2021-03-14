@@ -1,6 +1,7 @@
 Welcome to the Brown Political Review website wiki! This is primarily meant for developers and maintainers of the website.
 
 - Content Management
+  - [[Maintaining Content Accessibility]]
   - [[Changing the Popular Articles Carousel]]
   - [[Changing Category Names]]
   - [[Editing Navigation Menus]]
