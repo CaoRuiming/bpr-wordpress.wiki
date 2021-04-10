@@ -6,6 +6,7 @@
   - [[Scheduling Post Publish Times]]
   - [[Embedding D3 Graphics in Posts]]
   - [[Editing Alert Header Content]]
+  - [[Adding Pull Quotes to Posts]]
 - Development
   - [[Developer Cheat Sheet]]
   - [[Technical Details]]
